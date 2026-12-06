@@ -1,0 +1,187 @@
+{
+  "version": 1,
+  "page": "CheckpointNZ",
+  "updatedAt": 1796578636,
+  "scans": [
+    {
+      "at": 1796578636,
+      "outcome": "FEED",
+      "endReason": "WALL",
+      "posts": 81,
+      "ms": 31940,
+      "graphqlBodies": 36,
+      "rounds": 21
+    },
+    {
+      "at": 1796578338,
+      "outcome": "STARVED",
+      "endReason": "NO_FEED",
+      "posts": 81,
+      "ms": 9075,
+      "graphqlBodies": 0,
+      "rounds": 6
+    },
+    {
+      "at": 1796578015,
+      "outcome": "FEED",
+      "endReason": "WALL",
+      "posts": 81,
+      "ms": 5906,
+      "graphqlBodies": 7,
+      "rounds": 4
+    },
+    {
+      "at": 1796577682,
+      "outcome": "FEED",
+      "endReason": "WALL",
+      "posts": 81,
+      "ms": 6148,
+      "graphqlBodies": 7,
+      "rounds": 4
+    },
+    {
+      "at": 1796576474,
+      "outcome": "STARVED",
+      "endReason": "NO_FEED",
+      "posts": 81,
+      "ms": 9101,
+      "graphqlBodies": 0,
+      "rounds": 6
+    },
+    {
+      "at": 1796575892,
+      "outcome": "STARVED",
+      "endReason": "NO_FEED",
+      "posts": 81,
+      "ms": 9048,
+      "graphqlBodies": 0,
+      "rounds": 6
+    },
+    {
+      "at": 1796575590,
+      "outcome": "STARVED",
+      "endReason": "NO_FEED",
+      "posts": 81,
+      "ms": 9060,
+      "graphqlBodies": 0,
+      "rounds": 6
+    },
+    {
+      "at": 1796575301,
+      "outcome": "FEED",
+      "endReason": "WALL",
+      "posts": 81,
+      "ms": 7365,
+      "graphqlBodies": 7,
+      "rounds": 5
+    },
+    {
+      "at": 1796575016,
+      "outcome": "FEED",
+      "endReason": "WALL",
+      "posts": 81,
+      "ms": 6120,
+      "graphqlBodies": 7,
+      "rounds": 4
+    },
+    {
+      "at": 1796574693,
+      "outcome": "FEED",
+      "endReason": "WALL",
+      "posts": 81,
+      "ms": 7685,
+      "graphqlBodies": 7,
+      "rounds": 5
+    },
+    {
+      "at": 1796574400,
+      "outcome": "FEED",
+      "endReason": "WALL",
+      "posts": 81,
+      "ms": 8309,
+      "graphqlBodies": 7,
+      "rounds": 5
+    },
+    {
+      "at": 1796574098,
+      "outcome": "FEED",
+      "endReason": "WALL",
+      "posts": 81,
+      "ms": 6041,
+      "graphqlBodies": 7,
+      "rounds": 4
+    },
+    {
+      "at": 1796573814,
+      "outcome": "STARVED",
+      "endReason": "NO_FEED",
+      "posts": 81,
+      "ms": 8887,
+      "graphqlBodies": 0,
+      "rounds": 6
+    },
+    {
+      "at": 1796573510,
+      "outcome": "FEED",
+      "endReason": "WALL",
+      "posts": 81,
+      "ms": 6087,
+      "graphqlBodies": 7,
+      "rounds": 4
+    },
+    {
+      "at": 1796573204,
+      "outcome": "FEED",
+      "endReason": "WALL",
+      "posts": 81,
+      "ms": 6046,
+      "graphqlBodies": 6,
+      "rounds": 4
+    },
+    {
+      "at": 1796572917,
+      "outcome": "FEED",
+      "endReason": "WALL",
+      "posts": 81,
+      "ms": 6124,
+      "graphqlBodies": 7,
+      "rounds": 4
+    },
+    {
+      "at": 1796572625,
+      "outcome": "FEED",
+      "endReason": "WALL",
+      "posts": 81,
+      "ms": 7266,
+      "graphqlBodies": 9,
+      "rounds": 5
+    },
+    {
+      "at": 1796572320,
+      "outcome": "FEED",
+      "endReason": "WALL",
+      "posts": 81,
+      "ms": 6035,
+      "graphqlBodies": 7,
+      "rounds": 4
+    },
+    {
+      "at": 1796572024,
+      "outcome": "FEED",
+      "endReason": "WALL",
+      "posts": 81,
+      "ms": 6094,
+      "graphqlBodies": 7,
+      "rounds": 4
+    },
+    {
+      "at": 1796571711,
+      "outcome": "STARVED",
+      "endReason": "NO_FEED",
+      "posts": 81,
+      "ms": 9077,
+      "graphqlBodies": 0,
+      "rounds": 6
+    }
+  ]
+}
